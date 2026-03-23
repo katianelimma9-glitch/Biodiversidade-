@@ -1,0 +1,95 @@
+<!DOCTYPE html><html lang="pt-br">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Biodiversidade</title>
+  <style>
+    body {font-family: Arial, sans-serif; margin:0; background:#eef5ee; color:#333}
+    header {background:linear-gradient(rgba(0,0,0,0.5), rgba(0,0,0,0.5)), url('https://picsum.photos/1200/500?forest'); background-size:cover; color:white; padding:80px 20px; text-align:center}
+    header h1 {font-size:42px}
+    nav {background:#1b5e20; padding:12px; text-align:center; position:sticky; top:0}
+    nav a {color:white; margin:0 10px; text-decoration:none; font-weight:bold}
+    nav a:hover {text-decoration:underline}
+    section {padding:40px 20px; max-width:1000px; margin:auto}
+    h2 {color:#2e7d32}
+    .grid {display:grid; grid-template-columns:repeat(auto-fit, minmax(250px,1fr)); gap:20px}
+    .card {background:white; padding:20px; border-radius:12px; box-shadow:0 4px 10px rgba(0,0,0,0.1); transition:transform 0.3s}
+    .card:hover {transform:scale(1.05)}
+    img {width:100%; border-radius:10px; margin-top:10px}
+    button {background:#2e7d32; color:white; border:none; padding:10px 15px; border-radius:8px; cursor:pointer; margin-top:10px}
+    button:hover {background:#1b5e20}
+    footer {background:#2e7d32; color:white; text-align:center; padding:20px; margin-top:30px}
+  </style>
+  <script>
+    function mostrarMensagem() {
+      alert("Preserve a natureza! 🌱");
+    }
+  </script>
+</head>
+<body><header>
+  <h1>Biodiversidade</h1>
+  <p>Descubra a incrível diversidade da vida na Terra</p>
+  <button onclick="mostrarMensagem()">Clique para uma mensagem 🌿</button>
+</header><nav>
+  <a href="#oquee">O que é</a>
+  <a href="#tipos">Tipos</a>
+  <a href="#importancia">Importância</a>
+  <a href="#brasil">Brasil</a>
+  <a href="#animais">Animais</a>
+  <a href="#ameacas">Ameaças</a>
+  <a href="#conservacao">Conservação</a>
+</nav><section id="oquee">
+  <h2>O que é Biodiversidade?</h2>
+  <p>A biodiversidade é a variedade de vida no planeta, incluindo todos os seres vivos e os ambientes onde vivem.</p>
+  <img src="https://picsum.photos/800/400?nature">
+</section><section id="tipos">
+  <h2>Tipos de Biodiversidade</h2>
+  <div class="grid">
+    <div class="card"><h3>Genética</h3><p>Diferenças dentro da mesma espécie.</p></div>
+    <div class="card"><h3>Espécies</h3><p>Variedade de seres vivos.</p></div>
+    <div class="card"><h3>Ecossistemas</h3><p>Diferentes ambientes naturais.</p></div>
+  </div>
+</section><section id="importancia">
+  <h2>Importância</h2>
+  <p>Garante alimentos, medicamentos e equilíbrio ambiental.</p>
+  <img src="https://picsum.photos/800/400?animals">
+</section><section id="brasil">
+  <h2>Biodiversidade no Brasil</h2>
+  <p>O Brasil possui biomas como Amazônia, Cerrado e Caatinga.</p>
+  <img src="https://picsum.photos/800/400?brazil">
+</section><section id="animais">
+  <h2>Animais da Biodiversidade</h2>
+  <div class="grid">
+    <div class="card">
+      <h3>Onça-pintada</h3>
+      <p>Maior felino das Américas, vive em florestas.</p>
+      <img src="https://picsum.photos/300/200?jaguar">
+    </div>
+    <div class="card">
+      <h3>Arara</h3>
+      <p>Ave colorida muito importante para o ecossistema.</p>
+      <img src="https://picsum.photos/300/200?parrot">
+    </div>
+    <div class="card">
+      <h3>Coruja</h3>
+      <p>Caçadora noturna com visão aguçada.</p>
+      <img src="https://picsum.photos/300/200?owl">
+    </div>
+    <div class="card">
+      <h3>Marimbondo</h3>
+      <p>Inseto importante para controle de pragas.</p>
+      <img src="https://picsum.photos/300/200?wasp">
+    </div>
+  </div>
+</section><section id="ameacas">
+  <h2>Ameaças</h2>
+  <p>Desmatamento, poluição e mudanças climáticas.</p>
+  <img src="https://picsum.photos/800/400?deforestation">
+</section><section id="conservacao">
+  <h2>Conservação</h2>
+  <p>Preservar a natureza é essencial para o futuro.</p>
+  <img src="https://picsum.photos/800/400?forest">
+</section><footer>
+  <p>Autor: oh_negão</p>
+</footer></body>
+</html>
